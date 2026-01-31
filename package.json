@@ -1,0 +1,17 @@
+{
+	"name": "quickdocs-worker",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev",
+		"start": "wrangler dev"
+	},
+	"devDependencies": {
+		"wrangler": "^4.61.1"
+	},
+	"dependencies": {
+		"@octokit/rest": "^22.0.1",
+		"octokit": "^5.0.5"
+	}
+}
